@@ -2,6 +2,8 @@
 
 An interactive, single-file web simulator and probability calculator built for **Fortnite Chapter 7: Treasure Hunters**. Open animated Treasure Hunters Chests, test real Epic Games published drop rates (including **Saturday Treasure Hour** multipliers), simulate hundreds of thousands of chest rolls in seconds, and calculate your squad's exact cumulative odds of unlocking a **Pirate Shop Access Token** or **Solid Gold Weekly Outfit**.
 
+Try it here: https://qhizershareef.github.io/fortnite-treasure-chest-simulator/
+
 ![HTML5](https://img.shields.io/badge/HTML5-Single_File-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-CDN-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/Vanilla_JS-ES6+-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
